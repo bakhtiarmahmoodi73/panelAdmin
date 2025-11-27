@@ -1,6 +1,6 @@
 // src/components/LoginCard/LoginCard.tsx
 import React, { useState } from "react";
-import login from "../../src/assets/images/logs/login.svg"
+import login from "../assets/images/logs/login.svg"
 import {
   Box,
   Card,
