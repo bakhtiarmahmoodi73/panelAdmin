@@ -9,7 +9,7 @@ import {
   Link,
 } from "@mui/material";
 import { useNavigate } from "react-router-dom";
-import register from "../../src/assets/images/register/register.svg";
+import register from "../../src/assets/images/register/register.svg"
 
 // تعریف تایپ برای form data
 interface RegisterFormData {
