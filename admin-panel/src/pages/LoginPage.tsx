@@ -1,6 +1,6 @@
 // src/components/LoginCard/LoginCard.tsx
 import React, { useState } from "react";
-import login from "../assets/images/logs/login.svg"
+import login from "../assets/images/logs/login.svg";
 import {
   Box,
   Card,
@@ -55,8 +55,9 @@ const LoginCard: React.FC = () => {
 
   const handleForgotPasswordClick = (e: React.MouseEvent): void => {
   e.preventDefault();
-  navigate("/auth/forgot-password"); // یا مسیر مورد نظر شما
+  navigate("/auth/forgot-password");
 };
+
   return (
     <Card
       sx={{
