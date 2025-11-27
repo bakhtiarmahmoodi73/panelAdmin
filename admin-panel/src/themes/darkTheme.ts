@@ -3,7 +3,7 @@ import { createTheme } from "@mui/material/styles";
 
 export const darkTheme = createTheme({
   typography: {
-    fontFamily: '"Niramit", sans-serif',
+    fontFamily: '"Niramit"'
   },
   components: {
     MuiCssBaseline: {
